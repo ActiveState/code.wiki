@@ -2,7 +2,7 @@
 
 [Bash](Bash_index_0)  
 [Batch](Batch_index_0)   
-[C](C_index_0)
+[C](C_index_0)  
 [C++](C++_index_0)  
 [HTML](HTML_index_0)   
 [Java](Java_index_0)  
